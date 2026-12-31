@@ -47,21 +47,23 @@ I created three dashboards to present the analysis in a simple and understandabl
 
 ### 1. Executive Overview
 
-<img width="1324" height="747" alt="executive_overview" src="https://github.com/user-attachments/assets/28747130-83df-44ab-b64b-325c2473a23b" />
+<img width="1324" height="747" alt="executive_overview" src="https://github.com/user-attachments/assets/70f7a07e-c536-47a4-8852-06aee396b80e" />
 
 
 This dashboard provides an overall view of sales performance, revenue, orders and monthly trends.
 
 ### 2. Product & Return Analysis
 
-<img width="1326" height="748" alt="product" src="https://github.com/user-attachments/assets/8d4d62ac-ce51-4cd6-9b4f-8230d6b1f987" />
+<img width="1326" height="748" alt="product" src="https://github.com/user-attachments/assets/4e188905-e2c1-43a5-ab44-f775bb3f49c8" />
+
 
 
 This dashboard focuses on product performance and cancelled transactions.
 
 ### 3. Customer & RFM Analysis
 
-<img width="1326" height="748" alt="customer" src="https://github.com/user-attachments/assets/d13ec26c-cf7c-4c39-adb3-9af57f322f19" />
+<img width="1326" height="748" alt="customer" src="https://github.com/user-attachments/assets/1dfceb62-614c-4824-bc5d-b46e46e91a25" />
+
 
 
 This dashboard helps understand customer purchasing behaviour and identify different customer segments using RFM analysis.
